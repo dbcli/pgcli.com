@@ -10,6 +10,8 @@ Emacs mode is the default. In emacs mode you can press `Ctrl-a` to go to the beg
 
 When Vi mode is enabled you can use modal editing features offered by Vi in the REPL command line. For instance, press `Esc` key to go to normal mode and you can use `^` to go to the beginning and `$` to go to the end of a line. Pressing `i` will drop you into the insert mode.
 
+To restore text cut with `Ctrl+U` in Vi insert mode, press `Esc` to enter normal mode, then `p` to paste after the cursor or `P` to paste before it. In Vi insert mode, `Ctrl+Y` accepts the current completion. In Emacs mode, it pastes the cut text.
+
 ## pgcli-specific Keybindings
 
 The following keybindings are specific to pgcli:
