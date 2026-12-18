@@ -88,8 +88,19 @@ Now that the required dependencies are satisfied you are ready to install
 
     $ sudo pip install pgcli
 
-Linux:
-~~~~~~
+Debian and Ubuntu:
+~~~~~~~~~~~~~~~~~~
+
+Install ``pgcli`` from your distribution's package repository:
+
+.. code:: bash
+
+    $ sudo apt update
+    $ sudo apt install pgcli
+    $ pgcli --version
+
+Red Hat-based Linux:
+~~~~~~~~~~~~~~~~~~~~
 
 The recommended way to install Python packages is to use a package manager
 called called ``pip``. There is also an older package manager known as
@@ -104,12 +115,6 @@ Check if ``pip`` is installed on the system.
 If the above command returns an error, then you do not have pip installed on
 your computer. You can install it using your OS package manager.
 
-Debian based systems (Debian, Ubuntu, Mint etc)
-
-.. code:: bash
-
-    $ sudo apt-get install python-pip
-
 For Redhat based systems (Fedora, Centos, RHEL etc)
 
 .. code:: bash
@@ -117,15 +122,11 @@ For Redhat based systems (Fedora, Centos, RHEL etc)
     $ sudo yum install python-pip
 
 Pgcli uses ``psycopg`` to talk to postgres database. In order to install
-psycopg, you will need libpq and python-dev installed on your system. Since
+psycopg, you will need the PostgreSQL and Python development packages. Since
 ``psycopg`` is a C extension for Python, a C compiler is needed to install it
 on your system.
 
 .. code:: bash
-
-    $ sudo apt-get install libpq-dev python-dev   # debian
-
-    or
 
     $ sudo yum install postgresql-devel python-devel  # redhat
 
