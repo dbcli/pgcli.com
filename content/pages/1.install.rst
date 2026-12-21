@@ -6,12 +6,13 @@ Install
 Debian and Ubuntu
 =================
 
-Install pgcli from your distribution's repositories.
+Install ``pgcli`` from your distribution's package repository:
 
 .. code:: bash
 
-    $ sudo apt-get update
-    $ sudo apt-get install pgcli
+    $ sudo apt update
+    $ sudo apt install pgcli
+    $ pgcli --version
 
 The package manager installs the dependencies for you. If your distribution
 doesn't package pgcli or you need a newer version, see `Installing from PyPI`_.
@@ -49,7 +50,7 @@ Debian and Ubuntu provide it in the ``libpq5`` package.
 
 .. code:: bash
 
-    $ sudo apt-get install libpq5
+    $ sudo apt install libpq5
 
 Check the installation
 ======================

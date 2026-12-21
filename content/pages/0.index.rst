@@ -47,7 +47,7 @@ On Debian or Ubuntu, install the distribution package.
 
 .. code:: bash
 
-    $ sudo apt-get install pgcli
+    $ sudo apt install pgcli
 
 On macOS, use Homebrew.
 
