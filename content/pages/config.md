@@ -149,9 +149,11 @@ less_chatty = False
 # \d - Database name
 # \p - Database port
 # \i - Postgres PID
-# \# - "@" sign if logged in as superuser, '>' in other case
+# \# - '#' for a superuser, '>' for other users
 # \n - Newline
+# \T - '*' in a transaction, '!' in a failed transaction, '?' when disconnected, empty otherwise
 # \dsn_alias - name of dsn alias if -D option is used (empty otherwise)
+# \service - PostgreSQL service name (empty otherwise)
 prompt = '\u@\h:\d> '
 
 # Number of lines to reserve for the suggestion menu
