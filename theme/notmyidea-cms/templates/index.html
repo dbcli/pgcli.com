@@ -1,8 +1,9 @@
 {% extends "base.html" %}
 {% block content_title %}{% endblock %}
 {% block content %}
-{% if articles %}
-{% for article in articles %}
+{% set posts = articles_page.object_list if articles_page is defined else articles %}
+{% if posts %}
+{% for article in posts %}
     {% if loop.index == 1 %}
      <section id="content" class="body">
         <aside id="featured"><article>
@@ -30,7 +31,20 @@
         </article></li>
     {% endif %}
 {% endfor %}
+{% if posts|length > 1 %}
 </ol><!-- /#posts-list -->
+{% endif %}
+{% if articles_previous_page or articles_next_page %}
+<nav aria-label="Article pages">
+    {% if articles_previous_page %}
+    <a href="{{ SITEURL }}/{{ articles_previous_page.url }}" rel="prev">Newer articles</a>
+    {% endif %}
+    Page {{ articles_page.number }} of {{ articles_paginator.num_pages }}
+    {% if articles_next_page %}
+    <a href="{{ SITEURL }}/{{ articles_next_page.url }}" rel="next">Older articles</a>
+    {% endif %}
+</nav>
+{% endif %}
 </section><!-- /#content -->
 {% else %}
 <section id="content" class="body">
