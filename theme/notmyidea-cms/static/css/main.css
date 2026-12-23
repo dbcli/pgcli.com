@@ -142,6 +142,17 @@ aside, nav, article, figure {
 img.right figure.right {float: right; margin: 0 0 2em 2em;}
 img.left, figure.left {float: right; margin: 0 0 2em 2em;}
 
+.theme-preview {
+	display: block;
+	max-width: 100%;
+	padding: 0;
+	border: 0;
+	background: none;
+	cursor: pointer;
+}
+.theme-preview img {display: block; max-width: 100%;}
+.theme-preview:focus {outline: 2px solid #205081; outline-offset: 3px;}
+
 /*
 	Header
 *****************/
