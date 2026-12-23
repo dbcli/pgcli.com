@@ -222,5 +222,9 @@ float = ""
 
 # Automatically open SSH tunnels for the matched hosts
 [ssh tunnels]
-# ^example.*\.host$ = myuser:mypasswd@my.tunnel.com:4000
+# ^example.*\.host$ = myuser@my.tunnel.com:4000
+
+# Match a DSN alias before checking host rules
+[dsn ssh tunnels]
+# ^example_dsn$ = myuser@my.tunnel.com:4000
 ```
