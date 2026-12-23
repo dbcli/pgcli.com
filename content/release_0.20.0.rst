@@ -84,9 +84,9 @@ Internal Changes:
 .. _`Nathan Jhaveri`: https://github.com/nathanjhaveri
 .. _`Çağatay Yüksel`: https://github.com/cagatay
 .. _`Michael Kaminsky`: https://github.com/mikekaminsky
-.. _`inkn`: inkn
-.. _`Johannes Hoff`: Johannes Hoff
-.. _`Matheus Rosa`: Matheus Rosa
+.. _`inkn`: https://github.com/nkypy
+.. _`Johannes Hoff`: https://github.com/johshoff
+.. _`Matheus Rosa`: https://github.com/mdsrosa
 .. _`Artur Dryomov`: https://github.com/ming13
 .. _`Stuart Quin`: https://github.com/stuartquin
 .. _`Tamas Boros`: https://github.com/TamasNo1
