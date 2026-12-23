@@ -24,6 +24,6 @@ The following keybindings are specific to pgcli:
 | `F5` | Toggle Explain Mode on/off |
 | `Tab` | Force autocompletion at cursor on non-empty lines |
 | `Ctrl+space` | Initialize autocompletion at cursor, select the completion if menu is shown |
-| `Alt+Enter` | Insert line break (Emacs mode only, when not in safe multi-line mode) |
+| `Esc` then `Enter` or `Alt+Enter` | Run the current input in [safe multi-line mode]({filename}/pages/multi-line.md). In Emacs mode outside safe multi-line mode, insert a line break. |
 | `Ctrl+p` | Move up in command history (when no text is selected) |
 | `Ctrl+n` | Move down in command history (when no text is selected) |
