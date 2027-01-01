@@ -2,12 +2,20 @@ Title: SSH tunnel
 Slug: ssh_tunnel
 status: hidden
 
-Sometimes a database you want to connect to is not directly accessible by your local machine.
-For example only the SSH port might be open to external connections, or maybe the database is
-in a private network and only a single machine can communicate with it.
-For these cases you can ask Pgcli to create an SSH tunnel to that intermediate machine for you.
+If the database is reachable only from an SSH server, pgcli can open a tunnel
+through that server. With pip, install the optional SSH support in the same
+environment as pgcli.
 
-First scenario:
+```bash
+python -m pip install 'pgcli[sshtunnel]'
+```
+
+The PostgreSQL URI names the database as seen from the SSH server.
+`--ssh-tunnel` names the SSH server as seen from your computer.
+The examples below assume you can log in to the SSH server with a key.
+
+## PostgreSQL runs on the SSH server
+
 ```
 ----------------------------------------------------------------------
 
@@ -21,12 +29,15 @@ First scenario:
 
 ----------------------------------------------------------------------
 ```
-In this scenario, to connect to the remote database you would do:
+Here, `localhost` refers to the SSH server. The default ports are 22 for
+SSH and 5432 for PostgreSQL.
+
 ```bash
-$ pgcli postgresql://user:password@localhost/mydatabase --ssh-tunnel myserver.com
+pgcli postgresql://user@localhost/mydatabase --ssh-tunnel my.server.com
 ```
 
-Second scenario:
+## PostgreSQL runs on a private host
+
 ```
 --------------------------------------------------------------------------------------------------
 
@@ -41,21 +52,35 @@ Second scenario:
 
 --------------------------------------------------------------------------------------------------
 ```
-In this scenario, to connect to the remote database you would do:
+Connect to the SSH server as `john` on port 1022. From there, reach
+PostgreSQL as `user` on port 7777.
+
 ```bash
-$ pgcli postgresql://user:password@my.private.server.com:7777/mydatabase \
-    --ssh-tunnel john:mypass@myserver.com:1022
+pgcli postgresql://user@my.private.server.com:7777/mydatabase \
+    --ssh-tunnel john@my.server.com:1022
 ```
 
-## Config
-In the configuration file, you can match hosts (with regex) for which to automatically open SSH tunnels.
+## Choose a tunnel automatically
 
-For example
-```
+In the [config file]({filename}/pages/config.md), match a database host
+under `[ssh tunnels]` or a connection alias under `[dsn ssh tunnels]`.
+Both sections use regular expressions.
+
+```ini
+[alias_dsn]
+reports = postgresql://user@my.private.server.com:7777/mydatabase
+
+[dsn ssh tunnels]
+^reports$ = john@my.server.com:1022
+
 [ssh tunnels]
-^example.*\.host$ = myuser:mypasswd@my.tunnel.com:4000
-.*\.net = another.tunnel.com
+^my\.private\.server\.com$ = my.server.com
 ```
+
+With this configuration, `pgcli -D reports` uses the alias rule and connects
+to the SSH server as `john` on port 1022. Passing the database URI directly
+uses the host rule and port 22. The first match in each section wins.
+An explicit `--ssh-tunnel` takes precedence over both sections.
 
 ## Caveats
 * [ProxyJump](https://man.openbsd.org/ssh_config#ProxyJump) directives are
