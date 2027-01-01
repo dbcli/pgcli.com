@@ -92,25 +92,25 @@ Internal Changes:
 .. _`Nathan Jhaveri`: https://github.com/nathanjhaveri
 .. _`Çağatay Yüksel`: https://github.com/cagatay
 .. _`Michael Kaminsky`: https://github.com/mikekaminsky
-.. _`inkn`: inkn
-.. _`Johannes Hoff`: Johannes Hoff
-.. _`Matheus Rosa`: Matheus Rosa
+.. _`inkn`: https://github.com/nkypy
+.. _`Johannes Hoff`: https://github.com/johshoff
+.. _`Matheus Rosa`: https://github.com/mdsrosa
 .. _`Artur Dryomov`: https://github.com/ming13
 .. _`Stuart Quin`: https://github.com/stuartquin
 .. _`Tamas Boros`: https://github.com/TamasNo1
 .. _`Jacek Wielemborek`: https://github.com/d33tah
 .. _`Rodrigo Ramírez Norambuena`: https://github.com/roramirez
 .. _`Anthony Lai`: https://github.com/ajlai
-.. _`Ari Summer`: Ari Summer
-.. _`David Szotten`: David Szotten
-.. _`Fernando L. Canizo`: Fernando L. Canizo
+.. _`Ari Summer`: https://github.com/summera
+.. _`David Szotten`: https://github.com/davidszotten
+.. _`Fernando L. Canizo`: https://github.com/fernandocanizo
 .. _`Tim Sanders`: https://github.com/Gollum999
 .. _`Irina Truong`: https://github.com/j-bennet
 .. _`James Munson`: https://github.com/jmunson
 .. _`Jonathan Slenders`: https://github.com/jonathanslenders
 .. _`Fernando Mora`: https://github.com/fernandomora
 .. _`Stuart Quin`: https://github.com/stuartquin
-.. _`Timothy Cleaver`: Timothy Cleaver
+.. _`Timothy Cleaver`: https://github.com/timcleaver
 .. _`gtxx`: gtxx
 .. _`Joakim Koljonen`: https://github.com/koljonen
 .. _`Anže Pečar`: https://github.com/Smotko
